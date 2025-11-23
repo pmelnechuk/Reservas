@@ -1,0 +1,5 @@
+{
+  "name": "Selvarena Beach Volley",
+  "description": "A responsive web application for Selvarena, a beach volleyball court in the jungle, designed to manage bookings through an external chatbot. The site features user authentication, a gallery, location map, and an integrated chat interface.",
+  "requestFramePermissions": []
+}
